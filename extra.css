@@ -1,0 +1,46 @@
+/* 新しい構成用の追加スタイル（style.css のあとに読み込む） */
+
+/* ---------- 実績の数字（トップの下） ---------- */
+.highlights { padding: 28px 0; border-bottom: 1px solid var(--line); }
+.highlight-list { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.highlight-list li { display: flex; flex-direction: column; gap: 4px; padding-left: 14px; border-left: 3px solid var(--gold); }
+.highlight-list strong { font-family: 'Shippori Mincho', serif; font-size: 1.3rem; line-height: 1.4; }
+.highlight-list span { font-size: 12px; color: var(--text-soft); line-height: 1.6; }
+
+/* ---------- Works: ジャンプボタン・小見出し ---------- */
+.pillar-nav { list-style: none; margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+.pillar-nav a { display: inline-block; padding: 6px 16px; border: 1px solid var(--gold); border-radius: 999px; font-size: 13px; transition: background .25s ease, color .25s ease; }
+.pillar-nav a:hover, .pillar-nav a:focus-visible { background: var(--gold); color: #fff; }
+
+.subsection { scroll-margin-top: 88px; }
+.sub-label { margin: 32px 0 12px; font-weight: 700; font-size: 15px; }
+.sub-label-sm { margin: 22px 0 10px; font-size: 14px; font-weight: 500; color: var(--text-soft); }
+.grid-gap-top { margin-top: 24px; }
+
+/* ---------- 背景・工夫・結果 ---------- */
+.case dt { font-weight: 700; font-size: 11px; color: var(--gold); letter-spacing: .04em; }
+.case dd { margin-top: 2px; margin-bottom: 8px; font-size: 12px; line-height: 1.7; color: var(--text-soft); }
+.case-lead { max-width: 760px; margin-bottom: 20px; }
+.case-lead dd { font-size: 14px; color: var(--text); }
+.lead-note { max-width: 760px; margin-bottom: 16px; font-size: 14px; color: var(--text-soft); }
+
+/* ---------- 横長の画像（Instagram・対応表など）は全体が見えるように ---------- */
+.cms-card .thumb-cms.thumb-wide img { object-fit: contain; object-position: center; }
+
+/* 対応表は文字が小さいので、拡大表示だけ広くする */
+.lightbox-inner:has(img[src*="sitemap-migration"]) { max-width: min(1100px, 100%); }
+
+/* ---------- レスポンシブ ---------- */
+@media (max-width: 860px) {
+  .highlight-list { grid-template-columns: repeat(2, 1fr); gap: 20px 16px; }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .grid-3 { grid-template-columns: 1fr; }
+}
+
+/* ---------- スマホ・タブレットでは、トップの写真と文章を縦に並べる ---------- */
+@media (max-width: 860px) {
+  .hero-inner { flex-direction: column; align-items: flex-start; gap: 32px; }
+  .hero-photo { width: 100%; max-width: 340px; }
+}
