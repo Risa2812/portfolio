@@ -9,6 +9,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+<!-- GA4を使うときの手順:
+     1. 下の G-XXXXXXXXXX を、自分の測定IDに2か所とも書き換える
+     2. この説明の先頭の「感嘆符とハイフン2つ」のコメント開始と、一番下のコメント終了を消して、タグを有効にする
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+-->
 </head>
 <body>
 
@@ -32,9 +44,9 @@
     <img src="images/profile.jpg" alt="プロフィール写真">
     </div>
     <div class="hero-text">
-        <p class="hero-eyebrow">Web Design / In-house Design</p>
+        <p class="hero-eyebrow">Web運用・改善 / 広報デザイン</p>
     <h1 class="serif">つくることで、<br>伝わる。</h1>
-    <p class="lead">広報での実務経験を軸に、Web制作からグラフィックまで。<br>伝えたい相手に合わせてかたちを変えるデザインをしています。</p>
+    <p class="lead">大学の広報担当として、Webサイトの運用・改善から、バナー、SNS、印刷物、グッズ企画まで。<br>伝えたい相手に合わせて、かたちを変えながら届けています。</p>
     <div class="hero-cta">
       <a href="#works" class="btn btn-primary">Worksを見る</a>
       <a href="#contact" class="btn btn-outline">Contact</a>
@@ -42,20 +54,305 @@
     </div>
   </div>
 </section>
+
+<section class="highlights" aria-label="主な実績">
+  <div class="wrap">
+    <ul class="highlight-list">
+      <li><strong>8件 → 118件</strong><span>文化祭告知のアクセス（前年度比）</span></li>
+      <li><strong>クリック3倍</strong><span>小学部説明会のWeb広告（前回比）</span></li>
+      <li><strong>40 → 100</strong><span>Instagramのいいね数（平均）</span></li>
+      <li><strong>売上1位・2位</strong><span>文化祭のキャラクターグッズ</span></li>
+    </ul>
+  </div>
+</section>
+
 <div class="shapedividers_com-2466">
-<!--<svg class="divider" viewBox="0 0 1440 48" preserveAspectRatio="none"><path fill="currentColor" d="M0,24 C240,48 480,0 720,24 C960,48 1200,0 1440,24 L1440,48 L0,48 Z"></path></svg>-->
 
 <section class="section-alt" id="works">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Works</p>
       <h2 class="serif">制作実績</h2>
-      <p>広報職での実務実績と、Web制作の個人制作作品です。</p>
+      <p>大学広報での実務実績と、Web制作の個人制作作品です。</p>
+      <ul class="pillar-nav">
+        <li><a href="#works-web">Web運用・改善</a></li>
+        <li><a href="#works-pr">広報デザイン</a></li>
+        <li><a href="#works-print">印刷物・グッズ</a></li>
+        <li><a href="#works-personal">個人制作</a></li>
+      </ul>
     </div>
 
-    <div class="subsection">
+    <div class="subsection" id="works-web">
       <div class="subsection-title">
-        <h3>個人制作</h3><span>架空サイト 3点</span>
+        <h3>Web運用・改善</h3><span>CMS運用 / HTML・CSS / WordPress</span>
+      </div>
+      <p class="sub-label">既存ページの大幅な修正（制作中）</p>
+      <dl class="case case-lead">
+        <div><dt>背景</dt><dd>リニューアルの対象ではなかったページも、あわせて刷新することになった</dd></div>
+        <div><dt>工夫</dt><dd>目を引くことと、ほしい情報が分かりやすいことを意識。画像を制作し、HTMLとCSSで表現しながらレイアウトを組み立てた</dd></div>
+        <div><dt>結果</dt><dd>制作中のため、公開後に更新します</dd></div>
+      </dl>
+      <p class="sub-label sub-label-sm">メディア情報学科ページ</p>
+      <div class="grid grid-3">
+        <div class="card cms-card" data-full="images/gakka-before.jpg">
+          <div class="thumb thumb-cms"><img src="images/gakka-before.jpg" alt="学科ページ（変更前）"></div>
+          <div class="body">
+            <span class="tag">リニューアル前</span>
+            <p class="name">学科ページ（変更前）</p>
+            <p class="desc">変更前のページ。画像をクリックすると全体を見られます</p>
+          </div>
+        </div>
+        <div class="card cms-card" data-full="images/gakka-after.jpg">
+          <div class="thumb thumb-cms"><img src="images/gakka-after.jpg" alt="学科ページ（変更後）"></div>
+          <div class="body">
+            <span class="tag">強化ページ（制作中）</span>
+            <p class="name">学科ページ（変更後）</p>
+            <p class="desc">特色・目指せる職業・トピックスを上部にまとめ、知りたい情報にすぐ届く構成に。画像をクリックすると全体を見られます</p>
+          </div>
+        </div>
+      </div>
+      <p class="sub-label sub-label-sm">就職・資格ページ</p>
+      <div class="grid grid-3">
+        <div class="card cms-card" data-full="images/shuushoku-before.jpg">
+          <div class="thumb thumb-cms"><img src="images/shuushoku-before.jpg" alt="就職・資格ページ（変更前）"></div>
+          <div class="body">
+            <span class="tag">リニューアル前</span>
+            <p class="name">就職・資格ページ（変更前）</p>
+            <p class="desc">リンクと写真を並べた一覧ページ。画像をクリックすると全体を見られます</p>
+          </div>
+        </div>
+        <div class="card cms-card" data-full="images/shuushoku-after.jpg">
+          <div class="thumb thumb-cms"><img src="images/shuushoku-after.jpg" alt="就職・資格ページ（変更後）"></div>
+          <div class="body">
+            <span class="tag">強化ページ（制作中）</span>
+            <p class="name">就職・資格ページ（変更後）</p>
+            <p class="desc">就職状況・キャリアサポート・資格などを7つのポイントに整理し、バナーで次のページへつなぐ構成に。画像をクリックすると全体を見られます</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/shuukatsu-hero.png" alt="就職活動満足度の画像"></div>
+          <div class="body">
+            <span class="tag">画像制作・HTML/CSS</span>
+            <p class="name">就職活動満足度の見せ方</p>
+            <p class="desc">アンケート結果の数字を大きく見せ、おすすめサポートを順位で並べて、ひと目で伝わる形に。画像とHTML/CSSで表現</p>
+          </div>
+        </div>
+      </div>
+      <p class="sub-label">ページの整理とCMS移行</p>
+      <div class="grid grid-3">
+        <div class="card cms-card" data-full="images/sitemap-migration.png">
+          <div class="thumb thumb-cms thumb-wide"><img src="images/sitemap-migration.png" alt="司書課程サイトの旧・新ページ構成の対応表"></div>
+          <div class="body">
+            <span class="tag">Excel・情報設計</span>
+            <p class="name">司書課程サイトのページ整理</p>
+            <dl class="case">
+              <div><dt>やったこと</dt><dd>公開中のページ（13ページ）を整理して階層を作り直し、旧と新の対応をExcelの表にまとめてCMSへ移行</dd></div>
+              <div><dt>ポイント</dt><dd>新入生向けのページと教員紹介の階層を上げ、旧・新カリキュラムのページは統合</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <p class="sub-label">お知らせページ・プレスセンター</p>
+      <div class="grid grid-3">
+        <div class="card cms-card" data-full="images/artis-kouenkai.jpg">
+          <div class="thumb thumb-cms"><img src="images/artis-kouenkai.jpg" alt="講演会の案内"></div>
+          <div class="body">
+            <span class="tag">アーティスCMS・情報階層設計</span>
+            <p class="name">講演会のご案内</p>
+            <p class="desc">チラシから講師の顔写真を抜き出して掲載し、概要は表組みで整理。詳細は別リンクへ誘導</p>
+            <p class="desc">当日はほぼ満席となり、好評をいただきました</p>
+          </div>
+        </div>
+        <div class="card cms-card" data-full="images/artis-botanical.jpg">
+          <div class="thumb thumb-cms"><img src="images/artis-botanical.jpg" alt="ボタニカルLABO開催報告"></div>
+          <div class="body">
+            <span class="tag">アーティスCMS・構成力</span>
+            <p class="name">さがじょボタニカルLABO 開催報告</p>
+            <p class="desc">写真を多めに配置し、活動内容が伝わるカットをメインに選定。ブレンド精油紹介は表形式で構成</p>
+          </div>
+        </div>
+        <div class="card cms-card" data-full="images/oshirase01-full.jpg">
+          <div class="thumb thumb-cms"><img src="images/oshirase01-full.jpg" alt="プレスリリース掲載記事"></div>
+          <div class="body">
+            <span class="tag">WordPress・原稿からの構成・入稿</span>
+            <p class="name">大学プレスセンター掲載記事</p>
+            <p class="desc">プレスリリース原稿をもとにWordPressで構成。文章中心の原稿を、写真中心の見やすい形に再構成</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="subsection" id="works-pr">
+      <div class="subsection-title">
+        <h3>広報デザイン</h3><span>Web広告 / SNS / バナー</span>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="thumb"><img src="images/20260709_web（1200×628）_002.jpg" alt="小学部学校説明会バナー"></div>
+          <div class="body">
+            <span class="tag">保護者向け</span>
+            <p class="name">小学部学校説明会告知(Web広告)</p>
+            <p class="desc">保護者向け・夜間開催のため落ち着いた背景に、充実した学校生活が伝わる写真を採用。前回比3倍のクリック数を獲得し、来場者の半数がこの広告経由でした</p>
+          </div>
+        </div>
+        <div class="card cms-card" data-full="images/insta-insight.jpg">
+          <div class="thumb thumb-cms thumb-wide"><img src="images/insta-insight.jpg" alt="Instagram投稿のインサイト画面"></div>
+          <div class="body">
+            <span class="tag">SNS運用</span>
+            <p class="name">Instagram投稿（画像はCanvaで制作）</p>
+            <dl class="case">
+              <div><dt>やったこと</dt><dd>Web記事と連動した投稿を企画し、画像をCanvaで制作</dd></div>
+              <div><dt>結果</dt><dd>いいね数が平均40前後から100ほどに増加。ゆるキャラグランプリの結果告知の投稿は、ビュー7,065（約7割がフォロワー以外）、いいね146</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="card cms-card" data-full="images/insta-store.jpg">
+          <div class="thumb thumb-cms thumb-wide"><img src="images/insta-store.jpg" alt="Instagram投稿のインサイト画面（新商品紹介）"></div>
+          <div class="body">
+            <span class="tag">SNS運用</span>
+            <p class="name">さがっぱSTORE 新商品紹介の投稿</p>
+            <dl class="case">
+              <div><dt>やったこと</dt><dd>文化祭のグッズショップの新商品を、Canvaで作った画像で紹介</dd></div>
+              <div><dt>結果</dt><dd>いいね114、保存10</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <p class="sub-label">バナー制作（ターゲット別）</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="thumb"><img src="images/oc_banner.jpg" alt="オープンキャンパス告知バナー"></div>
+          <div class="body">
+            <span class="tag">受験生向け</span>
+            <p class="name">オープンキャンパス告知</p>
+            <p class="desc">夏休み開催の季節感を活かし、楽しげで柔らかい配色に。学科企画のかき氷を大きく見せ、食べている様子を想像できる構成に</p>
+            <p class="desc">762名が参加し、前年より25名増加しました</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/2025_aioi_topbanner.jpg" alt="文化祭告知バナー"></div>
+          <div class="body">
+            <span class="tag">一般向け</span>
+            <p class="name">文化祭告知</p>
+            <p class="desc">生徒が描いたポスターを原案に、世界観を引き継いだバナーとして構成</p>
+            <p class="desc">前年度アクセス8件が118件に増加しました</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/newbuild_banner.jpg" alt="新棟名称募集バナー"></div>
+          <div class="body">
+            <span class="tag">一般・学生向け</span>
+            <p class="name">新棟名称募集バナー</p>
+            <p class="desc">高級感を求められた依頼に応え、金のラインと明朝体で構成。1,200件の応募をいただきました</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/shikaku_banner003.jpg" alt="就職支援課バナー"></div>
+          <div class="body">
+            <span class="tag">学内者向け</span>
+            <p class="name">就職支援課リンクバナー</p>
+            <p class="desc">指定の「ビタミンカラー」をグラデーションにして視認性を確保。四角のモチーフで光を演出</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/sagappa.jpg" alt="学園キャラクターバナー"></div>
+          <div class="body">
+            <span class="tag">一般・学生向け</span>
+            <p class="name">学園キャラクターバナー</p>
+            <p class="desc">ゆるキャラグランプリの結果告知。指定フォントと順位を目立たせ、幅広い世代への訴求としてパステルカラーで親しみやすさを演出</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/newyear.jpg" alt="新年の挨拶"></div>
+          <div class="body">
+            <span class="tag">一般・学生向け</span>
+            <p class="name">新年の挨拶バナー</p>
+            <p class="desc">学園カラーと学園の花・マーガレットを使用。安心感を意識し人物写真を大きく配置、清潔感の伝わるフォントを選定</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="subsection" id="works-print">
+      <div class="subsection-title">
+        <h3>印刷物・グッズ</h3><span>グッズ企画 / リーフレット / 看板</span>
+      </div>
+      <p class="sub-label">文化祭キャラクターグッズ</p>
+      <p class="lead-note">幼稚園から大学までの総合学園・女子学生が多いという特性を踏まえ、キャラクターの可愛さを軸に企画しました。販売したグッズの売上で1位・2位を獲得しました（2日間で約2万人が来場した文化祭）。</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="thumb"><img src="images/goods-towel.jpg" alt="スポーツタオル"></div>
+          <div class="body">
+            <span class="tag">デザイン・入稿</span>
+            <p class="name">スポーツタオル</p>
+            <p class="desc">指定されたスポーツタオルのデザインから入稿までを担当</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/goods-clip.jpg" alt="前髪クリップ"></div>
+          <div class="body">
+            <span class="tag">提案・デザイン・入稿</span>
+            <p class="name">前髪クリップ</p>
+            <p class="desc">自主提案が採用された商品。提案から入稿まで担当</p>
+          </div>
+        </div>
+      </div>
+      <p class="sub-label">リーフレット・看板</p>
+      <div class="grid grid-3">
+        <div class="card leaflet-card" data-front="images/20260801_oc_omote.jpg" data-back="images/20260801_oc_ura.jpg">
+          <div class="thumb"><img src="images/20260801_oc_omote.jpg" alt="オープンキャンパスリーフレット"></div>
+          <div class="body">
+            <p class="name">オープンキャンパスリーフレット</p>
+            <p class="desc">入試課とのミーティングを通じて意図を汲み取り、Illustratorで制作。初めて一人で最初から最後まで担当したリーフレットで、限られた紙面の中での段組みのバランス調整に苦労しながらも、読みやすさと情報の優先順位を意識して構成</p>
+            <p class="desc">816名が参加し、全員に配布されました</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/shintou-kanban.jpg" alt="新棟オープン告知の看板デザイン"></div>
+          <div class="body">
+            <span class="tag">総務課からの依頼</span>
+            <p class="name">新棟オープン告知（看板用デザイン）</p>
+            <p class="desc">新棟のオープンを知らせる看板用のデザイン。完成予想パースを主役に、桜と金の細いラインで上品さと期待感を表現</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/booth.jpg" alt="文化祭キャラクターショップの様子"></div>
+          <div class="body">
+            <span class="tag">看板・POP</span>
+            <p class="name">文化祭キャラクターショップの看板・価格表</p>
+            <p class="desc">遠目からでも視認できることと、キャラクターショップとしての世界観が伝わることを両立。金額表示は一目でわかる配置・文字サイズを意識</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="subsection" id="works-other">
+      <div class="subsection-title">
+        <h3>その他</h3><span>イベント・動画編集</span>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="thumb"><img src="images/sagappa-costume.jpg" alt="着ぐるみのさがっぱ"></div>
+          <div class="body">
+            <span class="tag">イベント</span>
+            <p class="name">着ぐるみ活動</p>
+            <p class="desc">イベント時に、学園キャラクターの着ぐるみ活動を担当</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="images/video-editing.jpg" alt="Canvaでの動画編集画面"></div>
+          <div class="body">
+            <span class="tag">動画編集</span>
+            <p class="name">動画編集（Canva）</p>
+            <p class="desc">ゆるバース2025のエントリー動画を、Canvaで編集</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="subsection" id="works-personal">
+      <div class="subsection-title">
+        <h3>個人制作</h3><span>Web制作の学習・架空サイト 3点</span>
       </div>
       <div class="grid grid-3">
         <a href="https://risa2812.github.io/morinoCafe/" target="_blank" rel="noopener" class="card card-lg">
@@ -97,135 +394,6 @@
       </div>
     </div>
 
-    <div class="subsection">
-      <div class="subsection-title">
-        <h3>CMSお知らせページ</h3><span>wordpress/Artis cms</span>
-      </div>
-      <div class="grid grid-3">
-        <div class="card cms-card" data-full="images/artis-kouenkai.jpg">
-          <div class="thumb thumb-cms"><img src="images/artis-kouenkai.jpg" alt="講演会の案内"></div>
-          <div class="body">
-            <span class="tag">アーティスCMS・情報階層設計</span>
-            <p class="name">講演会のご案内</p>
-            <p class="desc">チラシから講師の顔写真を抜き出して掲載し、概要は表組みで整理。詳細は別リンクへ誘導</p>
-            <p class="desc">当日はほぼ満席となり、好評をいただきました</p>
-          </div>
-        </div>
-        <div class="card cms-card" data-full="images/artis-botanical.jpg">
-          <div class="thumb thumb-cms"><img src="images/artis-botanical.jpg" alt="ボタニカルLABO開催報告"></div>
-          <div class="body">
-            <span class="tag">アーティスCMS・構成力</span>
-            <p class="name">さがじょボタニカルLABO 開催報告</p>
-            <p class="desc">写真を多めに配置し、活動内容が伝わるカットをメインに選定。ブレンド精油紹介は表形式で構成</p>
-          </div>
-        </div>
-        <div class="card cms-card" data-full="images/oshirase01-full.jpg">
-          <div class="thumb thumb-cms"><img src="images/oshirase01-full.jpg" alt="プレスリリース掲載記事"></div>
-          <div class="body">
-            <span class="tag">WordPress・原稿からの構成・入稿</span>
-            <p class="name">大学プレスセンター掲載記事</p>
-            <p class="desc">プレスリリース原稿をもとにWordPressで構成。文章中心の原稿を、写真中心の見やすい形に再構成</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="subsection">
-      <div class="subsection-title">
-        <h3>バナー制作</h3><span>ターゲット別に7点を掲載</span>
-      </div>
-      <div class="grid grid-5">
-        <div class="card">
-          <div class="thumb"><img src="images/oc_banner.jpg" alt="オープンキャンパス告知バナー"></div>
-          <div class="body">
-            <span class="tag">受験生向け</span>
-            <p class="name">オープンキャンパス告知</p>
-            <p class="desc">夏休み開催の季節感を活かし、楽しげで柔らかい配色に。学科企画のかき氷を大きく見せ、食べている様子を想像できる構成に</p>
-            <p class="desc">762名が参加し、前年より25名増加しました</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="thumb"><img src="images/2025_aioi_topbanner.jpg" alt="文化祭告知バナー"></div>
-          <div class="body">
-            <span class="tag">一般向け</span>
-            <p class="name">文化祭告知</p>
-            <p class="desc">生徒が描いたポスターを原案に、世界観を引き継いだバナーとして構成</p>
-            <p class="desc">前年度アクセス8件が118件に増加しました</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="thumb"><img src="images/20260709_web（1200×628）_002.jpg" alt="小学部学校説明会バナー"></div>
-          <div class="body">
-            <span class="tag">保護者向け</span>
-            <p class="name">小学部学校説明会告知(Web広告)</p>
-            <p class="desc">保護者向け・夜間開催のため落ち着いた背景に、充実した学校生活が伝わる写真を採用。前回比3倍のクリック数を獲得し、来場者の半数がこの広告経由でした</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="thumb"><img src="images/shikaku_banner003.jpg" alt="就職支援課バナー"></div>
-          <div class="body">
-            <span class="tag">学内者向け</span>
-            <p class="name">就職支援課リンクバナー</p>
-            <p class="desc">指定の「ビタミンカラー」をグラデーションにして視認性を確保。四角のモチーフで光を演出</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="thumb"><img src="images/sagappa.jpg" alt="学園キャラクターバナー"></div>
-          <div class="body">
-            <span class="tag">一般・学生向け</span>
-            <p class="name">学園キャラクターバナー</p>
-            <p class="desc">ゆるキャラグランプリの結果告知。指定フォントと順位を目立たせ、幅広い世代への訴求としてパステルカラーで親しみやすさを演出</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="thumb"><img src="images/newyear.jpg" alt="新年の挨拶"></div>
-          <div class="body">
-            <span class="tag">一般・学生向け</span>
-            <p class="name">新年の挨拶バナー</p>
-            <p class="desc">学園カラーと学園の花・マーガレットを使用。安心感を意識し人物写真を大きく配置、清潔感の伝わるフォントを選定</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="thumb"><img src="images/newbuild_banner.jpg" alt="新棟名称募集バナー"></div>
-          <div class="body">
-            <span class="tag">一般・学生向け</span>
-            <p class="name">新棟名称募集バナー</p>
-            <p class="desc">高級感を求められた依頼に応え、金のラインと明朝体で構成。1,200件の応募をいただきました</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="subsection">
-      <div class="subsection-title">
-        <h3>印刷物・グッズ制作</h3><span>リーフレット・グッズ企画</span>
-      </div>
-      <div class="grid grid-3">
-        <div class="card leaflet-card" data-front="images/20260801_oc_omote.jpg" data-back="images/20260801_oc_ura.jpg">
-          <div class="thumb"><img src="images/20260801_oc_omote.jpg" alt="オープンキャンパスリーフレット"></div>
-          <div class="body">
-            <p class="name">オープンキャンパスリーフレット</p>
-            <p class="desc">入試課とのミーティングを通じて意図を汲み取り、Illustratorで制作。初めて一人で最初から最後まで担当したリーフレットで、限られた紙面の中での段組みのバランス調整に苦労しながらも、読みやすさと情報の優先順位を意識して構成</p>
-            <p class="desc">816名が参加し、全員に配布されました</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="thumb">準備中</div>
-          <div class="body">
-            <p class="name">文化祭キャラクターグッズ</p>
-            <p class="desc">幼稚園から大学までの総合学園・女子学生が多いという特性を踏まえ、キャラクターの可愛さを軸に企画。指定のスポーツタオルに加え、前髪クリップを自主提案し採用</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="thumb">準備中</div>
-          <div class="body">
-            <p class="name">文化祭キャラクターショップ看板</p>
-            <p class="desc">遠目からでも視認できることと、キャラクターショップとしての世界観が伝わることを両立。金額表示は一目でわかる配置・文字サイズを意識</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
   </div>
 </section>
 
@@ -239,24 +407,28 @@
       <div class="avatar"></div>
       <div>
         <h3 class="serif">「欲しい」に、気づける人でありたい。</h3>
-          <p>学校広報として、バナーやリーフレット、Web広告、CMS運用など、様々な立場の相手に向けてデザインをしてきました。</p>
-          <p>受験生には期待感を、保護者には安心感を。同じ情報でも、届ける相手によって伝え方は変わります。「相手が本当に欲しいものは何か」を考えることを、何より大切にしてきました。</p>
-          <p>最近はWeb制作の基礎も個人で学び、構築から運用まで、一貫して形にできる力を広げています。</p>
-          <p>誠実に、丁寧に。相手の気持ちに寄り添うデザインを、これからも続けていきたいです。</p>
+          <p>大学の広報担当として、Webサイトの運用・改善、バナーやリーフレット、Web広告、SNSなど、様々な立場の相手に向けて情報を届けてきました。</p>
+          <p>受験生には期待感を、保護者には安心感を。同じ情報でも、届ける相手によって伝え方は変わります。依頼されたことをそのまま形にするだけでなく、「相手が本当に欲しいものは何か」を考えて、気づいたことは自分から提案しています。</p>
+          <p>Web制作の基礎も個人で学び、HTMLとCSSで既存ページを直しながら、運用から構築まで一貫して形にできる力を広げています。</p>
+          <p>誠実に、丁寧に。相手の気持ちに寄り添う情報発信を、これからも続けていきたいです。</p>
         <div class="skills">
           <span class="skill-chip">HTML / CSS</span>
           <span class="skill-chip">Javascript(初級)</span>
           <span class="skill-chip">WordPress</span>
+          <span class="skill-chip">CMS（Artis）</span>
           <span class="skill-chip">Illustrator</span>
           <span class="skill-chip">Photoshop</span>
-   </div>
-<div class="qualifications">
-  <p class="qual-label">保有資格</p>
-  <ul class="qual-list">
-    <li>ウェブデザイン技能検定2級</li>
-    <li>Googleアナリティクス認定資格</li>
-  </ul>
-</div>
+          <span class="skill-chip">Canva</span>
+        </div>
+        <div class="qualifications">
+          <p class="qual-label">保有資格</p>
+          <ul class="qual-list">
+            <li>ウェブデザイン技能検定2級</li>
+            <li>Googleアナリティクス認定資格</li>
+            <li>情報セキュリティマネジメント</li>
+            <li>秘書技能検定2級</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -265,8 +437,9 @@
 <section class="section-alt contact" id="contact">
   <div class="wrap">
     <p class="eyebrow" style="color:var(--gold);font-size:13px;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px;">Contact</p>
-    <h2 class="serif">お仕事のご相談・ご連絡</h2>
-    <p>お気軽にご連絡ください。</p>
+    <h2 class="serif">ご連絡はこちら</h2>
+    <p>採用に関するご連絡や、お仕事のご相談はメールでお受けしています。</p>
+    <!-- 要差し替え: example@example.com を自分のメールアドレスに変える -->
     <a href="mailto:example@example.com" class="btn btn-primary">メールを送る</a>
   </div>
 </section>
