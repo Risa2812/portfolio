@@ -44,3 +44,226 @@
   .hero-inner { flex-direction: column; align-items: flex-start; gap: 32px; }
   .hero-photo { width: 100%; max-width: 340px; }
 }
+
+/* =====================================
+   PDF・印刷専用レイアウト
+   Web画面には影響しません
+===================================== */
+
+@media print {
+
+  /* A4縦 */
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    width: 100%;
+    background: #ffffff !important;
+    color: #2E2B24 !important;
+    font-size: 10pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ヘッダー・操作ボタンを非表示 */
+  header {
+    display: none !important;
+  }
+
+  .hero-cta,
+  .nav-toggle,
+  .lightbox,
+  .pillar-nav,
+  .btn {
+    display: none !important;
+  }
+
+  /* 背景・装飾 */
+  .shapedividers_com-2466 {
+    overflow: visible !important;
+  }
+
+  .shapedividers_com-2466::before {
+    display: none !important;
+  }
+
+  .section-alt {
+    background: #EAF1F1 !important;
+  }
+
+  /* 全体の余白 */
+  .wrap {
+    max-width: none !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  section {
+    padding: 12mm 0 !important;
+  }
+
+  /* ファーストビュー */
+  .hero {
+    padding: 15mm 0 !important;
+    overflow: visible !important;
+  }
+
+  .hero-inner {
+    gap: 10mm;
+  }
+
+  .hero-photo {
+    width: 65mm;
+    height: 48mm;
+  }
+
+  .hero h1 {
+    font-size: 27pt;
+  }
+
+  .hero p.lead {
+    font-size: 9pt;
+    margin-bottom: 0;
+  }
+
+  /* 実績数字 */
+  .highlights {
+    padding: 8mm 0 !important;
+  }
+
+  .highlight-list {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 6mm;
+  }
+
+  /* Worksは新しいページから */
+  #works {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .section-head {
+    margin-bottom: 8mm;
+  }
+
+  .subsection {
+    margin-bottom: 12mm;
+  }
+
+  .subsection-title {
+    margin-bottom: 5mm;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .sub-label {
+    margin-top: 7mm;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* 3列グリッドをPDFでは2列に変更 */
+  .grid {
+    display: block !important;
+  }
+
+  .grid > .card,
+  .grid > a.card {
+    display: inline-block !important;
+    vertical-align: top;
+    width: calc(50% - 10px) !important;
+    margin: 0 5px 7mm 0 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    transform: none !important;
+    box-shadow: none !important;
+    overflow: hidden;
+  }
+
+  /* カード内の分割を防ぐ */
+  .card,
+  .card .thumb,
+  .card .body,
+  .case,
+  .case div {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* 画像の表示 */
+  .card .thumb {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .card .thumb img {
+    max-width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .card .body {
+    padding: 10px 12px;
+  }
+
+  .card .desc {
+    font-size: 8pt;
+    line-height: 1.6;
+  }
+
+  .card .name {
+    font-size: 10pt;
+  }
+
+  .card .tag {
+    font-size: 8pt;
+  }
+
+  /* 長いCMS画像も全体を見せる */
+  .cms-card .thumb-cms {
+    height: 55mm;
+  }
+
+  .cms-card .thumb-cms img {
+    object-fit: contain;
+    object-position: center;
+  }
+
+  /* 個人制作 */
+  .card-lg .thumb {
+    aspect-ratio: 16 / 10;
+  }
+
+  /* 自己紹介は独立ページ */
+  #about {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .about-inner {
+    grid-template-columns: 35mm 1fr;
+    gap: 10mm;
+  }
+
+  .about-inner p {
+    font-size: 9pt;
+  }
+
+  /* PDFではメールボタンを省略 */
+  #contact {
+    display: none !important;
+  }
+
+  footer {
+    padding: 5mm 0;
+  }
+
+  /* リンク先URLの自動表示を防止 */
+  a[href]::after {
+    content: none !important;
+  }
+}
+
